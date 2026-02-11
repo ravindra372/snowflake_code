@@ -5,6 +5,5 @@ WITH tb1 as(
     order_date,
     user_id as customer_id,
     status
-
     from {{source('ravi','stg_order')}})
 select * from tb1
