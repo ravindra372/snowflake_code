@@ -1,4 +1,4 @@
-{config(materialized='table',
+{{config(materialized='table',
         transient='false')}}
 
 with customers as (
@@ -7,17 +7,14 @@ with customers as (
   first_name,
   last_name
 
-    from {{source('ravi','customer_data')}}
+    from {{ref('emph')}}
 
 ),
 
 orders as (
     select
-    id as order_id,
-    user_id as customer_id,
-    order_date,
-    status
-from {{source('ravi','stg_order')}}
+    *
+from {{ref('orders')}}
 
 ),
 

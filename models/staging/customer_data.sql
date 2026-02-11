@@ -1,6 +1,6 @@
 WITH tb1 as(
     select
-    id ,
+    id as customer_id,
     first_name,
     last_name
     from {{source('ravi','customer_data')}})
