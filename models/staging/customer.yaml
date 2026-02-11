@@ -1,0 +1,8 @@
+version: 2
+sources:
+    - name: ravi
+      database: "{{('pratice_db')}}"
+      schema: practice_schema
+      tables:
+        - name: customer_data
+        - name: stg_order
